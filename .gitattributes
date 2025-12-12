@@ -1,0 +1,16 @@
+# Normalize line endings and avoid LF/CRLF warnings
+* text=auto
+
+# Force LF in these text files (ensures consistent commits)
+*.js     text eol=lf
+*.ts     text eol=lf
+*.json   text eol=lf
+*.md     text eol=lf
+package-lock.json text eol=lf
+
+# Binary files
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary

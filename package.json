@@ -9,5 +9,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cookie-session": "^2.1.1",
+    "express-validator": "^7.3.1",
+    "nodemon": "^3.1.11",
+    "socket": "^1.1.44",
+    "socket.io": "^4.8.1"
+  }
 }
